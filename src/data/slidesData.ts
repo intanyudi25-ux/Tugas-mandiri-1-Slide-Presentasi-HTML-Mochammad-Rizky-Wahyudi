@@ -8,8 +8,8 @@ export const initialStudentProfile: StudentProfile = {
   course: "Cloud Computing (2 SKS)",
   lecturer: "Dosen Pengampu Mata Kuliah Cloud Computing",
   githubUrl: "https://github.com/intanyudi25-ux",
-  netlifyUrl: "https://cloudcart-hub-demo.netlify.app",
-  demoUrl: "https://cloudcart-hub-demo.netlify.app/dashboard.html",
+  netlifyUrl: "https://kalapos-cloud-rizky.netlify.app/",
+  demoUrl: "https://kalapos-cloud-rizky.netlify.app/dashboard.html",
 };
 
 export const slidesMeta: SlideItem[] = [

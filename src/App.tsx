@@ -26,6 +26,10 @@ export default function App() {
         if (!parsed.prodi || parsed.prodi === 'Teknik Informatika / Sistem Informasi') {
           parsed.prodi = 'Teknik Informatika / Software Engineering';
         }
+        if (!localStorage.getItem('cloudcart_netlify_url_v2') || !parsed.netlifyUrl || parsed.netlifyUrl === 'https://cloudcart-hub-demo.netlify.app') {
+          parsed.netlifyUrl = 'https://kalapos-cloud-rizky.netlify.app/';
+          localStorage.setItem('cloudcart_netlify_url_v2', '1');
+        }
         if (parsed.course && parsed.course.includes('Pertemuan 15')) {
           parsed.course = parsed.course.replace(/\s*-\s*Pertemuan 15/gi, '').replace(/Pertemuan 15/gi, '').trim();
         }
